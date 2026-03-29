@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>George Nathaniel Uy | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="floating-nav reveal-top">
+        <div class="logo">GU.</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#playground">Play</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-btn">Let's Talk</a>
+    </nav>
+
+    <section id="home" class="hero container">
+        <div class="hero-content">
+            <div class="anim-overflow"><span class="badge reveal-up delay-1">Available for work</span></div>
+            <h1 class="huge-text">
+                <div class="anim-overflow"><span class="reveal-up delay-2">Personal</span></div>
+                <div class="anim-overflow inline-header">
+                    <span class="reveal-up delay-3">Portfolio</span>
+                    <img src="PROFILE.jpg" alt="George Profile" class="hero-inline-img reveal-scale delay-4">
+                    <span class="reveal-up delay-5">.</span>
+                </div>
+            </h1>
+            <div class="hero-bottom-row">
+                <p class="hero-desc reveal-up delay-6">Information Technology student creating innovative, functional, and user-friendly digital solutions.</p>
+                <div class="hero-btns reveal-up delay-7">
+                    <a href="#portfolio" class="btn btn-primary">Explore Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <div class="social-icons">
+                        <a href="https://github.com/georgenathanielu-hub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://facebook.com/kobeuy22" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://instagram.com/geo_dems" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="scrolling-ticker reveal-up">
+        <div class="ticker-content">
+            <span>Web Development</span><i class="fa-solid fa-asterisk"></i>
+            <span>PHP & MySQL</span><i class="fa-solid fa-asterisk"></i>
+            <span>System Architecture</span><i class="fa-solid fa-asterisk"></i>
+            <span>UI/UX Design</span><i class="fa-solid fa-asterisk"></i>
+            <span>Web Development</span><i class="fa-solid fa-asterisk"></i>
+            <span>PHP & MySQL</span><i class="fa-solid fa-asterisk"></i>
+            <span>System Architecture</span><i class="fa-solid fa-asterisk"></i>
+            <span>UI/UX Design</span><i class="fa-solid fa-asterisk"></i>
+        </div>
+    </div>
+
+    <section id="about" class="about container">
+        <div class="bento-layout">
+            <div class="bento-box large-box solid-panel scroll-reveal">
+                <h3>Transforming ideas into digital experiences.</h3>
+                <p>I focus on building dynamic web applications, integrating secure databases, and creating seamless user experiences to deliver the best digital solutions.</p>
+                <a href="#" class="btn btn-secondary mt-20"><i class="fa-regular fa-file-lines"></i> Download CV</a>
+            </div>
+            <div class="bento-box solid-panel flex-center scroll-reveal delay-1">
+                <h4 class="huge-number">2</h4>
+                <p>Major Platforms Built</p>
+            </div>
+            <div class="bento-box solid-panel flex-center scroll-reveal delay-2">
+                <h4 class="huge-number">2</h4>
+                <p>Years Experience</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+        <div class="section-header scroll-reveal">
+            <h2>Selected Works</h2>
+            <p>Featured web development and academic platforms.</p>
+        </div>
+        
+        <div class="work-grid">
+            <div class="work-card scroll-reveal">
+                <img src="ics-coder.jpg" alt="ICS Coder Ranking System" class="work-img">
+                <div class="work-info">
+                    <h3>ICS Coder Ranking System</h3>
+                    <p>A department-wide platform featuring an integrated IDE, automated code evaluation, and a real-time point-based leaderboard.</p>
+                </div>
+            </div>
+            <div class="work-card scroll-reveal delay-1">
+                <img src="tourism-system.jpg" alt="Tourism System" class="work-img">
+                <div class="work-info">
+                    <h3>Tourism System</h3>
+                    <p>Web-based platform for managing tourism operations and booking data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="playground" class="playground container">
+        <div class="section-header scroll-reveal">
+            <h2>Playground</h2>
+            <p>Take a break and play a classic. Built with JavaScript.</p>
+        </div>
+        
+        <div class="tetris-wrapper solid-panel scroll-reveal">
+            <div class="tetris-container">
+                <canvas id="tetris" width="240" height="400"></canvas>
+            </div>
+            <div class="tetris-ui">
+                <h3>Tetris</h3>
+                <div class="score-board">
+                    <p>Score</p>
+                    <h4 id="tetris-score" class="huge-number">0</h4>
+                </div>
+                <div class="tetris-controls">
+                    <p><strong>Controls:</strong></p>
+                    <p><kbd>←</kbd> <kbd>→</kbd> : Move</p>
+                    <p><kbd>↑</kbd> : Rotate</p>
+                    <p><kbd>↓</kbd> : Drop</p>
+                </div>
+                <button id="start-tetris" class="btn btn-primary mt-20">Start Game</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery container">
+        <div class="section-header scroll-reveal">
+            <h2>Photography</h2>
+            <p>Moments captured from my nature adventures.</p>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item scroll-reveal">
+                <img src="14.jpg" alt="Nature Photo 1">
+            </div>
+            <div class="gallery-item scroll-reveal delay-1">
+                <img src="7.jpg" alt="Travel Photo 1">
+            </div>
+            <div class="gallery-item scroll-reveal delay-2">
+                <img src="11.jpg" alt="Nature Photo 2">
+            </div>
+            <div class="gallery-item scroll-reveal">
+                <img src="3.jpg" alt="Travel Photo 2">
+            </div>
+            <div class="gallery-item scroll-reveal delay-1">
+                <img src="12.jpg" alt="Nature Photo 3">
+            </div>
+            <div class="gallery-item scroll-reveal delay-2">
+                <img src="4.jpg" alt="Travel Photo 3">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section container">
+        <div class="section-header scroll-reveal">
+            <h2>Let's Connect</h2>
+            <p>Send me a message or leave a review of my portfolio.</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="solid-panel scroll-reveal">
+                <h3 style="font-size: 1.8em; margin-bottom: 25px;">Message Me</h3>
+                <form action="https://formsubmit.co/georgenathanieluy@pcb.edu.ph" method="POST" id="contact-form">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://georgenathanielu-hub.github.io/George-Portfolio/">
+                    
+                    <div class="form-group">
+                        <input type="text" name="Name" id="sender-name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="Email" id="sender-email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="Message" id="sender-message" class="form-control" placeholder="Write your message here..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+            <div class="solid-panel scroll-reveal delay-1">
+                <h3 style="font-size: 1.8em; margin-bottom: 25px;">Leave a Review</h3>
+                <form id="review-form">
+                    <div class="form-group">
+                        <input type="text" id="reviewer-name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="reviewer-text" class="form-control" placeholder="What do you think of my portfolio design and projects?" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-secondary" style="width: 100%; justify-content: center;">Post Review</button>
+                </form>
+                
+                <div class="reviews-list" id="reviews-list">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mega-footer container scroll-reveal">
+        <h1 class="huge-text footer-title">Have an idea?</h1>
+        <h1 class="huge-text footer-title outline-text">Let's build it.</h1>
+        
+        <div class="footer-bottom">
+            <div class="footer-info">
+                <p><i class="fa-solid fa-location-dot"></i> Purok 2, Carael<br>Botolan, Zambales</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/georgenathanielu-hub" class="btn btn-secondary" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://facebook.com/kobeuy22" class="btn btn-secondary" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+            </div>
+            <div class="footer-cta">
+                <a href="#contact" class="btn btn-primary btn-large">Get in touch <i class="fa-regular fa-paper-plane"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
