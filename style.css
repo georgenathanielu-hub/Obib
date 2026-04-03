@@ -1,7 +1,3 @@
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 120px; 
-}
 :root {
     /* Premium Monochromatic Palette */
     --bg-main: #0D0D0D;
@@ -158,6 +154,34 @@ a, button, input, textarea, .work-card, .gallery-item {
 .tetris-controls p { color: var(--text-muted); font-size: 0.95em; line-height: 1.8; margin-bottom: 5px; }
 kbd { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 4px; padding: 2px 6px; font-family: monospace; color: var(--text-main); font-size: 1.1em; }
 
+/* --- MOBILE TETRIS CONTROLS --- */
+.mobile-controls {
+    display: none;
+    gap: 15px;
+    margin-top: 25px;
+    justify-content: center;
+}
+.control-btn {
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 1.3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    touch-action: manipulation;
+    transition: 0.2s;
+    cursor: auto !important; 
+}
+.control-btn:active {
+    background: var(--text-main);
+    color: var(--bg-main);
+    transform: scale(0.9);
+}
+
 /* --- PHOTOGRAPHY GALLERY --- */
 .gallery { margin-bottom: 150px; }
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
@@ -258,4 +282,8 @@ kbd { background: var(--bg-main); border: 1px solid var(--border-color); border-
     /* Hide custom cursor on mobile touch screens */
     .cursor, .cursor-follower { display: none; }
     body, a, button, input, textarea, .work-card, .gallery-item { cursor: auto !important; }
+
+    /* Tetris Mobile Fixes */
+    .mobile-controls { display: flex; }
+    .tetris-controls { display: none; }
 }

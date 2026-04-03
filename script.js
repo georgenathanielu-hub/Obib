@@ -246,6 +246,42 @@ document.addEventListener('keydown', event => {
     }
 });
 
+// --- MOBILE TETRIS TOUCH CONTROLS ---
+function setupMobileControl(btnId, action) {
+    const btn = document.getElementById(btnId);
+    if (!btn) return;
+    
+    btn.addEventListener('touchstart', (e) => {
+        e.preventDefault();
+        if (isPlaying) action();
+    }, { passive: false });
+    
+    btn.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+        if (isPlaying) action();
+    });
+}
+
+setupMobileControl('btn-left', () => playerMove(-1));
+setupMobileControl('btn-right', () => playerMove(1));
+setupMobileControl('btn-drop', () => playerDrop());
+setupMobileControl('btn-rotate', () => {
+    const pos = player.pos.x;
+    let offset = 1;
+    playerRotate(player.matrix);
+    while (collide(arena, player)) {
+        player.pos.x += offset;
+        offset = -(offset + (offset > 0 ? 1 : -1));
+        if (offset > player.matrix[0].length) {
+            playerRotate(player.matrix); 
+            playerRotate(player.matrix);
+            playerRotate(player.matrix);
+            player.pos.x = pos;
+            return;
+        }
+    }
+});
+
 document.getElementById('start-tetris').addEventListener('click', (e) => {
     if (!isPlaying) {
         arena.forEach(row => row.fill(0));
